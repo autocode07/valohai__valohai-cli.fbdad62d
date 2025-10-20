@@ -34,7 +34,7 @@ def generate_sanitized_options(name):
             yield choice
 
 
-class RunCommand(click.Command):
+class RunCommand():
     """
     A dynamically-generated subcommand that has Click options for parameters and inputs.
     """
